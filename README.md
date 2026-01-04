@@ -1,43 +1,73 @@
-# ChatGPT AI Chatbot App
+# SparkBot
 
-<img src = "chat_gpt_1.png">
-<p>
-A Chatbot chat app built using the Flutter framework and OpenAI's GPT-3 language model.
-</p>
-
-### Show some :heart: and star the repo.
-
-## [Video tutorial available here](https://youtu.be/94JmNb1IhX0)
-
-#### [Subscribe to Codepur](https://youtube.com/hellocodepur)
+An AI-powered chatbot application built with Flutter, utilizing Groq's fast inference models for intelligent conversations.
 
 ## Features
 
-- Natural language understanding
-- Human-like conversation
-- Customizable to fit your use-case
-- Lightweight, easy to integrate with other apps
-- Open-source
+- **AI Chatbot**: Powered by Groq's advanced language models for fast and accurate responses.
+- **Speech-to-Text**: Integrated speech recognition for voice input.
+- **Persistent Storage**: Uses shared preferences to save chat history.
+- **Cross-Platform**: Runs on Android, iOS, Web, Windows, macOS, and Linux.
+- **Modern UI**: Built with Flutter and VelocityX for a sleek, responsive interface.
 
-## Prerequisites
+## Technologies Used
 
-- Flutter SDK
-- API key for OpenAI GPT-3 [Available here](https://beta.openai.com/account/api-keys)
+- **Flutter**: UI framework for cross-platform development.
+- **Dart OpenAI**: Integration with OpenAI-compatible APIs (Groq).
+- **Speech-to-Text**: Voice input functionality.
+- **Shared Preferences**: Local data storage.
+- **VelocityX**: UI components and utilities.
 
 ## Getting Started
 
-1. Clone the repository
-2. Run `flutter pub get` to install dependencies
-3. Replace the placeholder API key with your own in the `chat_screen.dart` file
-4. Run the app on an emulator or physical device
+### Prerequisites
 
-The chatbot can be further customized to fit your use-case by modifying the code in the `main.dart` file and other files. The source code for the chatbot is available on GitHub.
+- Flutter SDK (>=3.0.0)
+- Dart SDK (>=3.0.0)
 
-### Development by
+### Installation
 
-- OpenAI - https://openai.com
-- Flutter - https://flutter.dev/
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/sanchiarosette/sparkbot.git
+   cd sparkbot
+   ```
 
-Please open an issues on the repository if you find any bugs or if you would like to contribute.
+2. Install dependencies:
+   ```bash
+   flutter pub get
+   ```
 
-Code and documentation Copyright 2023 [Pawan Kumar](https://www.codepur.dev). Code released under the [Apache License](./LICENSE). Docs released under [Creative Commons](https://creativecommons.org/licenses/by/3.0/).
+3. Run the app:
+   ```bash
+   flutter run
+   ```
+
+### Building for Production
+
+- **Android**: `flutter build apk`
+- **iOS**: `flutter build ios`
+- **Web**: `flutter build web`
+- **Windows**: `flutter build windows`
+- **macOS**: `flutter build macos`
+- **Linux**: `flutter build linux`
+
+## Usage
+
+1. Launch the app on your device.
+2. Start chatting with the AI by typing or using voice input.
+3. Your conversation history is automatically saved.
+
+## Configuration
+
+Make sure to configure your API keys for Groq/OpenAI in the app settings or environment variables.
+
+## Contributing
+
+Contributions are welcome! Please fork the repository and submit a pull request.
+
+
+## Acknowledgments
+
+- Groq for providing fast inference models.
+- Flutter community for the amazing framework.
