@@ -30,7 +30,7 @@ class _ChatScreenState extends State<ChatScreen> {
 
   @override
   void initState() {
-    const apiKey = "YOUR_API_KEY_HERE";
+    const apiKey = "YOUR_API_KEY_HERE"; // Replace with your actual Groq API key
     OpenAI.apiKey = apiKey;
     OpenAI.baseUrl = "https://api.groq.com/openai";
     _loadMessages();
@@ -81,7 +81,6 @@ class _ChatScreenState extends State<ChatScreen> {
       });
     }
   }
-
 
   // Link for api - https://beta.openai.com/account/api-keys
 
@@ -179,8 +178,8 @@ class _ChatScreenState extends State<ChatScreen> {
               child: TextField(
                 controller: _controller,
                 onSubmitted: (value) => _sendMessage(),
-                decoration: const InputDecoration.collapsed(
-                    hintText: "Ask anything"),
+                decoration:
+                    const InputDecoration.collapsed(hintText: "Ask anything"),
               ),
             ),
             IconButton(
